@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Tasks UI</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="user-profile">
+            <img
+              src="https://picsum.photos/seed/drdavid/50/50"
+              alt="Dr David's avatar"
+              class="avatar"
+            />
+            <div class="user-info">
+              <h4>David Doe</h4>
+              <p>David456@email.com</p>
+            </div>
+          </div>
+          <nav class="main-nav">
+            <ul>
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-table-columns"></i>
+                  <span>Dashboard</span></a
+                >
+              </li>
+              <li>
+                <a href="#" class="active"
+                  ><i class="fa-solid fa-list-check"></i>
+                  <span>My task</span></a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="sidebar-bottom">
+          <ul>
+            <li>
+              <a href="#"
+                ><i class="fa-solid fa-gear"></i> <span>Settings</span></a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="mobile-menu-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="content-header">
+          <h1>My tasks</h1>
+          <button class="btn btn-primary">
+            <i class="fa-solid fa-plus"></i> New Task
+          </button>
+        </header>
+
+        <section class="filters">
+          <div class="filter-group search-bar">
+            <i class="fa-solid fa-search"></i>
+            <input type="text" placeholder="Search projects" />
+          </div>
+          <div class="filter-group date-picker">
+            <i class="fa-solid fa-calendar-days"></i>
+            <input type="text" value="12 Apr, 2021" />
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <button class="btn btn-filter">
+            <i class="fa-solid fa-filter"></i> Apply Filter
+          </button>
+        </section>
+
+        <section class="task-list-container">
+          <ul class="task-list">
+            <li class="task-item">
+              <div class="task-details">
+                <input type="checkbox" id="task1" />
+                <label for="task1">Finalize the quarterly report for Q2.</label>
+              </div>
+              <div class="task-meta">
+                <span class="due-date">Due: Tomorrow</span>
+                <span class="tag tag-high">High Priority</span>
+              </div>
+            </li>
+            <li class="task-item">
+              <div class="task-details">
+                <input type="checkbox" id="task2" />
+                <label for="task2"
+                  >Prepare the budget proposal for the upcoming project.</label
+                >
+              </div>
+              <div class="task-meta">
+                <span class="due-date">Due: 23 Dec</span>
+                <span class="tag tag-high">High Priority</span>
+              </div>
+            </li>
+            <li class="task-item completed">
+              <div class="task-details">
+                <input type="checkbox" id="task3" checked />
+                <label for="task3"
+                  >Conduct user testing for the new feature.</label
+                >
+              </div>
+              <div class="task-meta">
+                <span class="due-date">Due: In 3 Days</span>
+                <span class="tag tag-completed">Completed</span>
+              </div>
+            </li>
+            <li class="task-item">
+              <div class="task-details">
+                <input type="checkbox" id="task4" />
+                <label for="task4"
+                  >Update the design mockups based on feedback.</label
+                >
+              </div>
+              <div class="task-meta">
+                <span class="due-date due-overdue">Due: 2days ago</span>
+                <span class="tag tag-overdue">Overdue</span>
+              </div>
+            </li>
+            <li class="task-item">
+              <div class="task-details">
+                <input type="checkbox" id="task5" />
+                <label for="task5"
+                  >Schedule team meeting to discuss roadmap.</label
+                >
+              </div>
+              <div class="task-meta">
+                <span class="due-date">Due: Tomorrow</span>
+                <span class="tag tag-low">Low Priority</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
